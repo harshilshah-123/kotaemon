@@ -1,0 +1,7 @@
+# Minimal deps - all local, no cloud
+pypdf>=4.0.0
+numpy>=1.24.0
+requests>=2.31.0
+# optional
+tqdm>=4.66.0
+reportlab>=4.0.0  # only for auto-creating demo PDF
