@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+storage/*.npy
+storage/*.json
+storage/*.pkl
+

@@ -1,0 +1,16 @@
+# Minimal dependencies for local RAG - all free & local
+# Core PDF reading
+pypdf>=4.0.0
+# Vector math
+numpy>=1.24.0
+# HTTP calls to Ollama (no heavy SDK needed, just requests)
+requests>=2.31.0
+# Optional but helpful: progress bar
+tqdm>=4.66.0
+# Optional: if you prefer sentence-transformers over Ollama embeddings,
+# uncomment below for local fast embeddings (no API needed)
+# fastembed>=0.2.0
+# sentence-transformers>=2.2.0
+
+# For the optional Gradio UI in app.py --gradio mode
+# gradio>=4.0.0
